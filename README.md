@@ -1,1 +1,18 @@
-# tpmp-lab3
+# TPMP Lab 3
+
+## Overview
+Работа с SQLite и C
+
+## Author
+Safiulin Artem
+
+## Usage
+Компиляция:
+gcc file.c -lsqlite3
+
+## Branches
+main – основная работа  
+examples – примеры SQLite
+
+## Notes
+Примеры реализованы по tutorialsPoint и ZetCode
